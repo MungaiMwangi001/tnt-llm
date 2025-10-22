@@ -1,0 +1,6 @@
+.env
+.history
+__pycache__/
+myenv/
+.vscode/
+__pycache__
